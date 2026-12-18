@@ -1,5 +1,7 @@
 # SOLO · leitura acompanhada em música
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366819.svg)](https://doi.org/10.5281/zenodo.25366819)
+
 Aplicativo livre e gratuito para quem toca em eventos, cerimônias e recitais. Funciona no navegador e pode ser instalado no celular, no iPhone e no tablet (menu do navegador → “Adicionar à Tela de Início”).
 
 **Abrir o app:** https://gomesreuel.github.io/solo/
@@ -25,6 +27,6 @@ O SOLO traz um acervo de obras em domínio público, já arranjadas, e o evento-
 
 ## Como citar
 
-Silva, Reuel Gomes da. *SOLO: um aplicativo para leitura acompanhada em música*. Versão 1.0.0. 2026. Disponível em: https://github.com/gomesreuel/solo.
+Silva, Reuel Gomes da. *SOLO: um aplicativo para leitura acompanhada em música*. Zenodo, 2026. DOI: [10.5281/zenodo.25366819](https://doi.org/10.5281/zenodo.25366819) (todas as versões; versão 1.0.0: [10.5281/zenodo.25366820](https://doi.org/10.5281/zenodo.25366820)).
 
 Contato: reuel.aulas@gmail.com · parte do projeto [MODA](https://gomesreuel.github.io/moda/).
