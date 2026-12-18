@@ -1,0 +1,9 @@
+{
+  "title": "SOLO: um aplicativo para leitura acompanhada em música",
+  "upload_type": "software",
+  "description": "<p>Aplicativo livre (web, instalável no celular, iPhone e tablet) para músicos que tocam em eventos. Organiza partituras e monta o repertório de cada evento no tempo desejado; gera acompanhamento de piano em estilos variados (balada, valsa, marcha, coral, baião, xote, bossa nova, samba, choro e toada) e toca junto com a melodia, com a partitura acompanhando; converte MusicXML em PDF e PDF ou foto em MusicXML. Inclui acervo de obras em domínio público com as fontes indicadas.</p>",
+  "creators": [{"name": "Silva, Reuel Gomes da"}],
+  "license": "MIT",
+  "language": "por",
+  "keywords": ["educação musical", "leitura acompanhada", "acompanhamento musical", "repertório para eventos", "MusicXML", "recursos educacionais abertos"]
+}

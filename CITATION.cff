@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se usar o SOLO, cite-o assim."
+title: "SOLO: um aplicativo para leitura acompanhada em música"
+type: software
+authors:
+  - family-names: "Silva"
+    given-names: "Reuel Gomes da"
+    email: "reuel.aulas@gmail.com"
+license: MIT
+url: "https://gomesreuel.github.io/solo/"
+repository-code: "https://github.com/gomesreuel/solo"
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - educação musical
+  - leitura acompanhada
+  - acompanhamento musical
+  - repertório para eventos
+  - MusicXML
+  - recursos educacionais abertos
