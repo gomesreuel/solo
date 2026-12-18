@@ -10,7 +10,7 @@ license: MIT
 doi: "10.5281/zenodo.25366819"
 url: "https://gomesreuel.github.io/solo/"
 repository-code: "https://github.com/gomesreuel/solo"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-18"
 keywords:
   - educação musical
