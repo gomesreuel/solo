@@ -301,6 +301,7 @@ h2.sec{font-size:clamp(24px,4vw,32px);margin:28px 0 14px}
 .setnav{display:flex;gap:8px;align-items:center;justify-content:space-between}
 .setnav .nx{flex:1;text-align:right;font-size:14px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .osmd-cursor,[id^=cursorImg]{pointer-events:none}
+.letra{max-width:1100px;margin:12px auto 0;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 14px}.letra summary{font-weight:700;cursor:pointer;min-height:32px;display:flex;align-items:center}.letra p{margin:6px 0 4px;font-size:17px;line-height:1.6}
 #rMore{display:none}
 .top .sync{margin-left:auto}.top .inst{flex:none}.mark span{white-space:nowrap}
 @media(max-width:480px){#syncTop{display:none}.top .inst{margin-left:auto}}
@@ -677,7 +678,7 @@ async function loadAcervo(){
    const sc=parseScore(base);const auto=autoHarmonize(sc),h=harmonyFromScore(sc);
    const chords=auto.map((c,k)=>(h&&h[k])||c);
    const r=arrangeXml(base,a.style,chords);const v=a.voltas||1;
-   DEMOS.push({id:a.id,demo:true,acervo:true,title:a.title,composer:a.composer,style:a.genre,tags:a.tags||[],xml:r.xml,arr:{style:a.style,chords},tempo:sc.tempo,voltas:v,dur:Math.round(sc.quarters*60/sc.tempo*v),key:keyName(sc.fifths,sc.mode),meter:sc.beats+'/'+sc.bt,notes:''});
+   DEMOS.push({id:a.id,demo:true,acervo:true,title:a.title,composer:a.composer,style:a.genre,tags:a.tags||[],xml:r.xml,arr:{style:a.style,chords},tempo:sc.tempo,voltas:v,dur:Math.round(sc.quarters*60/sc.tempo*v),key:keyName(sc.fifths,sc.mode),meter:sc.beats+'/'+sc.bt,notes:'',letra:a.letra||''});
   }catch(e){console.warn('acervo',a.id,e)}
   if(i%3===2)await new Promise(r=>setTimeout(r,0));
  }
@@ -1061,7 +1062,7 @@ async function drawReader(){
  $('#rOpts').hidden=!hasXml;$('#rFromWrap').hidden=!hasXml;
  $('#rPlay').setAttribute('aria-label',hasXml?'Tocar':'Metrônomo');
  if(hasXml){
-  try{R.sc=parseScore(w.xml,'PSOLO');body.innerHTML='<div class="paper" id="rPaper"></div>';R.o=await renderScore($('#rPaper'),w.xml,{zoom:R.zoom*(innerWidth<600?.7:innerWidth>=900?1.25:1),cursor:true});R.steps=cursorSteps(R.o);R.o.cursor.show();R.si=0}
+  try{R.sc=parseScore(w.xml,'PSOLO');body.innerHTML=(w.letra?'<details class="letra"><summary>Letra</summary><p>'+esc(w.letra).replace(/\n/g,'<br>')+'</p></details>':'')+'<div class="paper" id="rPaper"></div>';R.o=await renderScore($('#rPaper'),w.xml,{zoom:R.zoom*(innerWidth<600?.7:innerWidth>=900?1.25:1),cursor:true});R.steps=cursorSteps(R.o);R.o.cursor.show();R.si=0}
   catch(e){body.innerHTML='<div class="empty" style="margin:16px">'+esc(e.message)+'</div>'}
  }else{
   const buf=await IDB.get('pdfs',w.id);

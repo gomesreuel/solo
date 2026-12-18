@@ -1,5 +1,5 @@
 // SOLO: funciona sem internet depois da primeira visita (rede primeiro, cópia guardada como reserva)
-const CACHE='solo-v1.0.1';
+const CACHE='solo-v1.1.0';
 const CORE=['./','index.html','acervo.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

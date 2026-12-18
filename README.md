@@ -16,7 +16,7 @@ Aplicativo livre e gratuito para quem toca em eventos, cerimônias e recitais. F
 
 ## Acervo
 
-O SOLO traz um acervo de obras em domínio público, já arranjadas, e o evento-modelo “Festa de fim de ano (3 h)”. Cada obra indica a fonte da transcrição: Ryan’s Mammoth Collection (1883), O’Neill, Aird’s Airs, American Fife (via music21), coleções ABC de Bill Gray, John Chambers, Bert Van Vreckem e Colin Hume, e o acervo PDMX (CC0).
+O SOLO traz um acervo de obras em domínio público, já arranjadas — incluindo cantigas tradicionais brasileiras de *Música na escola primária* (MEC, Biblioteca da Professora Brasileira, 1962), com página indicada — e o evento-modelo “Festa de fim de ano (3 h)”. Cada obra indica a fonte da transcrição: Ryan’s Mammoth Collection (1883), O’Neill, Aird’s Airs, American Fife (via music21), coleções ABC de Bill Gray, John Chambers, Bert Van Vreckem e Colin Hume, e o acervo PDMX (CC0).
 
 ## Créditos e licenças
 
